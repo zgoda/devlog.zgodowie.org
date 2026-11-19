@@ -16,23 +16,23 @@
     "not dead"
   ],
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.4",
+    "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.6",
     "@picocss/pico": "^2.1.1",
-    "astro": "^7.4.2",
+    "astro": "^7.4.13",
     "astro-robots-txt": "^1.0.0",
     "dayjs": "^1.11.23",
-    "marked": "^18.1.1",
+    "marked": "^18.2.1",
     "rehype-figure-title": "^1.1.0",
     "remark-gfm": "^4.0.1",
     "vfile": "^6.0.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@typescript-eslint/eslint-plugin": "^8.72.0",
-    "@typescript-eslint/parser": "^8.72.0",
-    "eslint": "^10.13.0",
+    "@typescript-eslint/eslint-plugin": "^8.73.0",
+    "@typescript-eslint/parser": "^8.73.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-astro": "^3.2.1",
     "typescript": "^6.0.3"
   },
