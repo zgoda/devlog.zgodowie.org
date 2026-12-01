@@ -1,5 +1,4 @@
 {
-    "editor.formatOnSave": true,
-    "editor.formatOnPaste": true,
-    "chat.disableAIFeatures": true
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true
 }
