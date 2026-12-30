@@ -20,18 +20,18 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@picocss/pico": "^2.1.1",
-    "astro": "^7.5.3",
+    "astro": "^7.5.5",
     "astro-robots-txt": "^1.0.0",
     "dayjs": "^1.11.23",
-    "marked": "^18.4.4",
+    "marked": "^18.4.5",
     "rehype-figure-title": "^1.1.0",
     "remark-gfm": "^4.0.1",
-    "vfile": "^6.0.3"
+    "vfile": "^6.0.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
     "typescript": "^6.0.3"
